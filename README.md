@@ -57,6 +57,13 @@ itself. See [docs/osc.md](docs/osc.md) for the official OSC table and what it im
 - Vendor control selector: `0x02` on the extension unit
 - Pan ±130°, tilt ±90°, zoom 0–100 (≈1.0–2.0×), FOV 86° / 78° / 65°
 
+## Built on this
+
+- **[obsbot-controller](https://github.com/brendanwelsh/obsbot-controller)** — gamepad control
+  app for the Tiny 3, which only exposes the features verified here
+- **[obsbot-obs-dock](https://github.com/brendanwelsh/obsbot-obs-dock)** — camera dock for
+  OBS Studio
+
 ## Credit
 
 The V3 frame format, CRC-16/USB scheme and the Tiny 2 opcode table come from
